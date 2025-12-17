@@ -1,0 +1,7 @@
+User-agent: *
+Disallow:
+
+# Allow all crawlers to access the site. If you have pages you want to block,
+# add paths like: Disallow: /private/
+
+Sitemap: https://your-username.github.io/TodoList-App/sitemap.xml
